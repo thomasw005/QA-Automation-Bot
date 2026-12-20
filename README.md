@@ -1,6 +1,37 @@
-# QA Bot
+# QA Automation Bot
 
-A Discord bot that connects a Minecraft account to a server so QA testers can summon it to specific lobbies via slash commands.
+A Discord-integrated Minecraft bot designed to
+streamline multiplayer software quality assurance
+and testing workflows.
+
+The bot connects a Minecraft account to a server
+and provides testers with Discord commands to
+navigate lobbies, execute commands, monitor session
+status, and manage connections remotely.
+
+## Features
+
+- Discord slash command integration
+- Minecraft server connectivity
+- Automated lobby navigation
+- Remote command execution
+- Session status monitoring
+- Automatic session disconnection
+- Environment-based credential configuration
+
+## Technologies
+
+- JavaScript
+- Node.js
+- Discord API
+- Mineflayer
+
+## Purpose
+
+This project explores the automation of repetitive
+tasks in multiplayer game testing environments,
+reducing the need for manual interactions during
+quality assurance workflows.
 
 ## Prerequisites
 
